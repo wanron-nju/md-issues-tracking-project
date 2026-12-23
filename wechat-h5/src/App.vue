@@ -1220,6 +1220,7 @@ const refreshDiskStats = () => {
                     v-model="fileList"
                     :max-count="1"
                     accept="image/*"
+                    result-type="file"
                   />
                 </div>
               </template>
@@ -1379,6 +1380,7 @@ const refreshDiskStats = () => {
                       :model-value="rectifiedCache[issue.id]?.file ? [rectifiedCache[issue.id].file] : []"
                       :max-count="1"
                       accept="image/*"
+                      result-type="file"
                       @update:model-value="(files) => handleFixPhotoUpload(issue.id, files?.[0])"
                     >
                       <van-button size="small" class="btn-light-grey-blue btn-press-effect">
